@@ -1,6 +1,6 @@
 (() => {
-	// Same key as youtubeApiKey in default-config.json. A search costs 100 of its 10000 daily quota units.
-	const API_KEY = "AIzaSyDTk1OPRI9cDkAK_BKsBcv10DQCHse-QaA";
+	// A search costs 100 of the 10000 daily quota units
+	const API_KEY = "AIzaSyAs-HwZ2JhguJgnlzn68DyYEoRK1IPRe60";
 	const SEARCH_URL = "https://www.googleapis.com/youtube/v3/search";
 
 	const panel = document.querySelector("#addfromurl .collapse-list");
