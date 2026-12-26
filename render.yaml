@@ -1,0 +1,8 @@
+services:
+  - type: web
+    name: synctube
+    runtime: node
+    plan: free
+    buildCommand: npm ci
+    # APP_URL makes the server ping itself while clients are online, so the free plan does not sleep mid-session
+    startCommand: APP_URL=$RENDER_EXTERNAL_URL node build/server.js

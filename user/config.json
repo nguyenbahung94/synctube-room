@@ -1,0 +1,4 @@
+{
+	"requestLeaderOnPause": true,
+	"unpauseWithoutLeader": true
+}
