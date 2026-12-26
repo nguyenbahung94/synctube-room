@@ -5,4 +5,8 @@ services:
     plan: free
     buildCommand: npm ci
     # APP_URL makes the server ping itself while clients are online, so the free plan does not sleep mid-session
-    startCommand: APP_URL=$RENDER_EXTERNAL_URL node build/server.js
+    # The free disk is wiped on every start; USERS_JSON restores the admin account so /setup does not come back
+    startCommand: if [ -n "$USERS_JSON" ]; then printf '%s' "$USERS_JSON" > user/users.json; fi; APP_URL=$RENDER_EXTERNAL_URL node build/server.js
+    envVars:
+      - key: USERS_JSON
+        sync: false
