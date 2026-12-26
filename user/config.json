@@ -1,4 +1,494 @@
 {
 	"requestLeaderOnPause": true,
-	"unpauseWithoutLeader": true
+	"unpauseWithoutLeader": true,
+	"emotes": [
+		{
+			"name": ":100:",
+			"image": "/img/emotes/100.webp"
+		},
+		{
+			"name": ":bachtuoc:",
+			"image": "/img/emotes/bachtuoc.webp"
+		},
+		{
+			"name": ":banhkem:",
+			"image": "/img/emotes/banhkem.webp"
+		},
+		{
+			"name": ":bia:",
+			"image": "/img/emotes/bia.webp"
+		},
+		{
+			"name": ":buom:",
+			"image": "/img/emotes/buom.webp"
+		},
+		{
+			"name": ":caheo:",
+			"image": "/img/emotes/caheo.webp"
+		},
+		{
+			"name": ":cao:",
+			"image": "/img/emotes/cao.webp"
+		},
+		{
+			"name": ":caphe:",
+			"image": "/img/emotes/caphe.webp"
+		},
+		{
+			"name": ":cauvong:",
+			"image": "/img/emotes/cauvong.webp"
+		},
+		{
+			"name": ":cavoi:",
+			"image": "/img/emotes/cavoi.webp"
+		},
+		{
+			"name": ":chao:",
+			"image": "/img/emotes/chao.webp"
+		},
+		{
+			"name": ":chaptay:",
+			"image": "/img/emotes/chaptay.webp"
+		},
+		{
+			"name": ":chemmieng:",
+			"image": "/img/emotes/chemmieng.webp"
+		},
+		{
+			"name": ":chimcanhcut:",
+			"image": "/img/emotes/chimcanhcut.webp"
+		},
+		{
+			"name": ":clown:",
+			"image": "/img/emotes/clown.webp"
+		},
+		{
+			"name": ":cu:",
+			"image": "/img/emotes/cu.webp"
+		},
+		{
+			"name": ":cuoikhoc:",
+			"image": "/img/emotes/cuoikhoc.webp"
+		},
+		{
+			"name": ":cuoilan:",
+			"image": "/img/emotes/cuoilan.webp"
+		},
+		{
+			"name": ":daulau:",
+			"image": "/img/emotes/daulau.webp"
+		},
+		{
+			"name": ":ech:",
+			"image": "/img/emotes/ech.webp"
+		},
+		{
+			"name": ":gacon:",
+			"image": "/img/emotes/gacon.webp"
+		},
+		{
+			"name": ":ganotrung:",
+			"image": "/img/emotes/ganotrung.webp"
+		},
+		{
+			"name": ":gau:",
+			"image": "/img/emotes/gau.webp"
+		},
+		{
+			"name": ":gautruc:",
+			"image": "/img/emotes/gautruc.webp"
+		},
+		{
+			"name": ":gian:",
+			"image": "/img/emotes/gian.webp"
+		},
+		{
+			"name": ":henho:",
+			"image": "/img/emotes/henho.webp"
+		},
+		{
+			"name": ":hethon:",
+			"image": "/img/emotes/hethon.webp"
+		},
+		{
+			"name": ":hoadao:",
+			"image": "/img/emotes/hoadao.webp"
+		},
+		{
+			"name": ":hoahong:",
+			"image": "/img/emotes/hoahong.webp"
+		},
+		{
+			"name": ":hongio:",
+			"image": "/img/emotes/hongio.webp"
+		},
+		{
+			"name": ":khichemat:",
+			"image": "/img/emotes/khichemat.webp"
+		},
+		{
+			"name": ":khoc:",
+			"image": "/img/emotes/khoc.webp"
+		},
+		{
+			"name": ":kylan:",
+			"image": "/img/emotes/kylan.webp"
+		},
+		{
+			"name": ":laplanh:",
+			"image": "/img/emotes/laplanh.webp"
+		},
+		{
+			"name": ":liecmat:",
+			"image": "/img/emotes/liecmat.webp"
+		},
+		{
+			"name": ":like:",
+			"image": "/img/emotes/like.webp"
+		},
+		{
+			"name": ":lua:",
+			"image": "/img/emotes/lua.webp"
+		},
+		{
+			"name": ":luoi:",
+			"image": "/img/emotes/luoi.webp"
+		},
+		{
+			"name": ":ma:",
+			"image": "/img/emotes/ma.webp"
+		},
+		{
+			"name": ":mat:",
+			"image": "/img/emotes/mat.webp"
+		},
+		{
+			"name": ":matsao:",
+			"image": "/img/emotes/matsao.webp"
+		},
+		{
+			"name": ":mattim:",
+			"image": "/img/emotes/mattim.webp"
+		},
+		{
+			"name": ":meocuoi:",
+			"image": "/img/emotes/meocuoi.webp"
+		},
+		{
+			"name": ":meocuoikhoc:",
+			"image": "/img/emotes/meocuoikhoc.webp"
+		},
+		{
+			"name": ":meodoi:",
+			"image": "/img/emotes/meodoi.webp"
+		},
+		{
+			"name": ":meohihi:",
+			"image": "/img/emotes/meohihi.webp"
+		},
+		{
+			"name": ":meohon:",
+			"image": "/img/emotes/meohon.webp"
+		},
+		{
+			"name": ":meokhoc:",
+			"image": "/img/emotes/meokhoc.webp"
+		},
+		{
+			"name": ":meosoc:",
+			"image": "/img/emotes/meosoc.webp"
+		},
+		{
+			"name": ":meotim:",
+			"image": "/img/emotes/meotim.webp"
+		},
+		{
+			"name": ":meoxao:",
+			"image": "/img/emotes/meoxao.webp"
+		},
+		{
+			"name": ":moihon:",
+			"image": "/img/emotes/moihon.webp"
+		},
+		{
+			"name": ":ngap:",
+			"image": "/img/emotes/ngap.webp"
+		},
+		{
+			"name": ":ngau:",
+			"image": "/img/emotes/ngau.webp"
+		},
+		{
+			"name": ":ngu:",
+			"image": "/img/emotes/ngu.webp"
+		},
+		{
+			"name": ":nguong:",
+			"image": "/img/emotes/nguong.webp"
+		},
+		{
+			"name": ":nhac:",
+			"image": "/img/emotes/nhac.webp"
+		},
+		{
+			"name": ":nhanrang:",
+			"image": "/img/emotes/nhanrang.webp"
+		},
+		{
+			"name": ":ong:",
+			"image": "/img/emotes/ong.webp"
+		},
+		{
+			"name": ":phaohoa:",
+			"image": "/img/emotes/phaohoa.webp"
+		},
+		{
+			"name": ":pizza:",
+			"image": "/img/emotes/pizza.webp"
+		},
+		{
+			"name": ":quy:",
+			"image": "/img/emotes/quy.webp"
+		},
+		{
+			"name": ":raica:",
+			"image": "/img/emotes/raica.webp"
+		},
+		{
+			"name": ":rua:",
+			"image": "/img/emotes/rua.webp"
+		},
+		{
+			"name": ":rungrung:",
+			"image": "/img/emotes/rungrung.webp"
+		},
+		{
+			"name": ":sao:",
+			"image": "/img/emotes/sao.webp"
+		},
+		{
+			"name": ":suynghi:",
+			"image": "/img/emotes/suynghi.webp"
+		},
+		{
+			"name": ":suyt:",
+			"image": "/img/emotes/suyt.webp"
+		},
+		{
+			"name": ":tanchay:",
+			"image": "/img/emotes/tanchay.webp"
+		},
+		{
+			"name": ":tenlua:",
+			"image": "/img/emotes/tenlua.webp"
+		},
+		{
+			"name": ":them:",
+			"image": "/img/emotes/them.webp"
+		},
+		{
+			"name": ":tiec:",
+			"image": "/img/emotes/tiec.webp"
+		},
+		{
+			"name": ":tim:",
+			"image": "/img/emotes/tim.webp"
+		},
+		{
+			"name": ":timdap:",
+			"image": "/img/emotes/timdap.webp"
+		},
+		{
+			"name": ":timdoi:",
+			"image": "/img/emotes/timdoi.webp"
+		},
+		{
+			"name": ":timlaplanh:",
+			"image": "/img/emotes/timlaplanh.webp"
+		},
+		{
+			"name": ":timlon:",
+			"image": "/img/emotes/timlon.webp"
+		},
+		{
+			"name": ":timmuiten:",
+			"image": "/img/emotes/timmuiten.webp"
+		},
+		{
+			"name": ":timno:",
+			"image": "/img/emotes/timno.webp"
+		},
+		{
+			"name": ":timvo:",
+			"image": "/img/emotes/timvo.webp"
+		},
+		{
+			"name": ":trasua:",
+			"image": "/img/emotes/trasua.webp"
+		},
+		{
+			"name": ":vaytay:",
+			"image": "/img/emotes/vaytay.webp"
+		},
+		{
+			"name": ":votay:",
+			"image": "/img/emotes/votay.webp"
+		},
+		{
+			"name": ":xinma:",
+			"image": "/img/emotes/xinma.webp"
+		},
+		{
+			"name": ":yeu:",
+			"image": "/img/emotes/yeu.webp"
+		},
+		{
+			"name": ":adorable:",
+			"image": "https://i.imgur.com/5GxNwDY.png"
+		},
+		{
+			"name": ":angry:",
+			"image": "https://i.imgur.com/Mx9lhMZ.png"
+		},
+		{
+			"name": ":artist:",
+			"image": "https://i.imgur.com/8wQxnse.png"
+		},
+		{
+			"name": ":back:",
+			"image": "https://i.imgur.com/hafcTP1.png"
+		},
+		{
+			"name": ":beaten:",
+			"image": "https://i.imgur.com/QIvPD83.png"
+		},
+		{
+			"name": ":cold:",
+			"image": "https://i.imgur.com/fwgJPJ2.png"
+		},
+		{
+			"name": ":confusion:",
+			"image": "https://i.imgur.com/rQHCTPI.png"
+		},
+		{
+			"name": ":doh:",
+			"image": "https://i.imgur.com/EaFIosT.png"
+		},
+		{
+			"name": ":drink:",
+			"image": "https://i.imgur.com/mSeXSIk.png"
+		},
+		{
+			"name": ":eh:",
+			"image": "https://i.imgur.com/lrpyuCX.png"
+		},
+		{
+			"name": ":ehehe:",
+			"image": "https://i.imgur.com/UrxypoB.png"
+		},
+		{
+			"name": ":fallen:",
+			"image": "https://i.imgur.com/ihYXAlM.png"
+		},
+		{
+			"name": ":frustrated:",
+			"image": "https://i.imgur.com/pSY67Ja.gif"
+		},
+		{
+			"name": ":goodmood:",
+			"image": "https://i.imgur.com/t5WgyL6.gif"
+		},
+		{
+			"name": ":happy:",
+			"image": "https://i.imgur.com/2JNBCk7.png"
+		},
+		{
+			"name": ":hmm:",
+			"image": "https://i.imgur.com/u0O7xrc.png"
+		},
+		{
+			"name": ":honor:",
+			"image": "https://i.imgur.com/Dkn7JfX.png"
+		},
+		{
+			"name": ":hot:",
+			"image": "https://i.imgur.com/9IHCj1a.png"
+		},
+		{
+			"name": ":hungry:",
+			"image": "https://i.imgur.com/QoVVKYK.png"
+		},
+		{
+			"name": ":idea:",
+			"image": "https://i.imgur.com/l3HoqtG.png"
+		},
+		{
+			"name": ":ill:",
+			"image": "https://i.imgur.com/EgY26B0.png"
+		},
+		{
+			"name": ":awesome:",
+			"image": "https://i.imgur.com/3COHK8w.png"
+		},
+		{
+			"name": ":lovebreak:",
+			"image": "https://i.imgur.com/FcTCnCx.png"
+		},
+		{
+			"name": ":loveformoney:",
+			"image": "https://i.imgur.com/Z18e5NZ.png"
+		},
+		{
+			"name": ":money:",
+			"image": "https://i.imgur.com/1uM0wky.png"
+		},
+		{
+			"name": ":nani:",
+			"image": "https://i.imgur.com/bePPNni.png"
+		},
+		{
+			"name": ":ok:",
+			"image": "https://i.imgur.com/gub2TDR.png"
+		},
+		{
+			"name": ":ontheway:",
+			"image": "https://i.imgur.com/fWWBeBz.png"
+		},
+		{
+			"name": ":romantic:",
+			"image": "https://i.imgur.com/sze1iiu.png"
+		},
+		{
+			"name": ":sad:",
+			"image": "https://i.imgur.com/yAjo1kC.png"
+		},
+		{
+			"name": ":scared:",
+			"image": "https://i.imgur.com/rsqs0fw.png"
+		},
+		{
+			"name": ":sleep:",
+			"image": "https://i.imgur.com/UbR9xv3.png"
+		},
+		{
+			"name": ":think:",
+			"image": "https://i.imgur.com/nAoKYYi.png"
+		},
+		{
+			"name": ":tired:",
+			"image": "https://i.imgur.com/mKCmaIQ.png"
+		},
+		{
+			"name": ":tricky:",
+			"image": "https://i.imgur.com/gC7NlqY.png"
+		},
+		{
+			"name": ":writer:",
+			"image": "https://i.imgur.com/rJLs4Ig.png"
+		},
+		{
+			"name": ":haxe:",
+			"image": "https://i.imgur.com/F9Tllyv.png"
+		}
+	]
 }
